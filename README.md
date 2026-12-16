@@ -7,8 +7,8 @@ Este é o meu portfólio pessoal como desenvolvedor web, criado para apresentar 
 ## ✨ Funcionalidades
 
 - Apresentação pessoal e profissional
-- Seção "Sobre mim"
-- Carrossel de projetos com prints, descrição e link para o código
+- Seção de tecnologias
+- Lista de projetos com fluxo de arquitetura, descrição e link para o código
 - Links para redes sociais
 - Alternância entre tema claro e escuro
 - Efeitos visuais suaves com animações
@@ -28,20 +28,11 @@ Este é o meu portfólio pessoal como desenvolvedor web, criado para apresentar 
 
 ## 💻 Projetos Apresentados
 
-- **Clone da Interface da Netflix**  
-  Replica visual da página inicial e tela de login da Netflix, com foco em layout responsivo, tipografia, ícones, gradientes e interação visual similar à plataforma original. Desenvolvido com HTML, CSS e JavaScript puros.
-
-- **Tech Future 2025**  
-  Landing page futurista com foco em inovação.
-
-- **Painel Clima**  
-  Dashboard com API de clima exibindo dados em tempo real.
-
-- **My E-commerce**  
-  Loja virtual com carrinho funcional e modais de produto.
-
-- **Buscador de Filmes**  
-  App que consome a API TMDB para busca e exibição de filmes.
+- **[API de Notificações (TCC)](https://github.com/dsmonteiro25/notifications-api)**: Meu TCC na UFMA: comparação experimental entre WebSockets e Server-Sent Events em microsserviços, com testes de carga.
+- **[Encurtador de URLs com Analytics](https://github.com/dsmonteiro25/shortener-analytics)**: Redirecionamento com cache no Redis e registro de cliques em segundo plano, com limite de requisições por IP.
+- **[Kanban Colaborativo](https://github.com/dsmonteiro25/kanban-realtime)**: Quadros de tarefas sincronizados em tempo real, com login e segurança por linha no banco.
+- **Sistema de Parquímetro em Java**: orientação a objetos e testes com JUnit 5.
+- **App em Realidade Aumentada**: Unity, C# e AR Foundation.
 
 ---
 
